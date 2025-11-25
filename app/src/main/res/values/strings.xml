@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Malawi Market Prices</string>
+    <string name="login">Login</string>
+    <string name="logout">Logout</string>
+    <string name="update_price">Update Price</string>
+    <string name="admin_dashboard">Admin Dashboard</string>
+</resources>
